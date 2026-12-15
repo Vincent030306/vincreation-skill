@@ -1,15 +1,15 @@
-# VinCreation Skill (`vincreation-skill`)
+# VinCreation Skill Suite (`vincreation-skill`)
 
-**Production-grade vertical 9:16 cartoon 3D story short skill** (*2D slapstick bean-head characters in a sculpted colourful 3D inked world*, rendered in Three.js + Remotion).
+**Production-grade vertical 9:16 animated storytelling skill suite** rendered deterministically in **Three.js + Custom GLSL + Remotion** — complete with portable render, still-check, kinetic ID/EN subtitle, procedural audio, and full-timeline BS.1770-4 LUFS QA scripts.
 
-Combines the proven visual foundation of `cartoon-3d-short` (`STYLE_BIBLE`, measured lighting/ink/DOF/bloom/grade numeric reports) with every **VinCreation v3** upgrade proven on *Ghost Army v3*:
-- Sculpted beveled/Lathe 3D vehicles & lived-in environments (zero boxy primitives)
-- Full 2D slapstick character acting (`squash`, `hatPop`, props, comic FX, zero frozen statues)
-- 30+ fast comedy beats & off-stage reaction cutaways
-- Dynamic `orbit` / `crane` / breath cameras & 3D particle pools
-- Mandatory non-obstructive lower-safe-band kinetic subtitles (**Indonesian & English**) + expressive VO support
-- Outer-edge comic speedlines, slamming stamps, and top-right safe-corner badges
-- Portable cross-platform render, still-check, subtitle, audio, and full-timeline BS.1770-4 LUFS QA scripts
+---
+
+## Included Art Styles
+
+| Style | Skill Path | Visual Aesthetic | Best Genres |
+| :--- | :--- | :--- | :--- |
+| **1. Cartoon 3D Slapstick (v3)** | [`./SKILL.md`](./SKILL.md) *(repo root)* | 2D expressive slapstick bean-head characters in a sculpted colourful 3D inked world (world `InkPass`, DOF, comic overlays, 30+ comedy cutaways) | History, science, viral story explainers, comedy |
+| **2. Roblox Anime-Cinematic (v3)** | [`./skills/vincreation-roblox-anime/SKILL.md`](./skills/vincreation-roblox-anime/SKILL.md) | Authentic zero-neck Roblox R6 characters, matte layered 3D anime hair, bold thick-outlined 2D faces, HDR lava/rune armor textures, sculpted 3D weapons (`Demon-King Longsword`, `Volcanic Greatsword`, `8 Spirit Blades`), 10 zero-noise GLSL/3D VFX (`Arch Portal`, `Erupting Crystal Wave`, `Rising Roblox Cubes`, `Severable Solo-Leveling HUDs`), 85mm `LensBlur` bokeh & 2-frame B&W impact flashes | Dark fantasy, Solo-Leveling / RPG leveling drama, anime action shorts |
 
 ---
 
@@ -17,38 +17,42 @@ Combines the proven visual foundation of `cartoon-3d-short` (`STYLE_BIBLE`, meas
 
 ```text
 vincreation-skill/
-├── SKILL.md                          # Main skill contract & 12-step pipeline
-├── README.md                         # This installation & usage guide
-├── references/
-│   ├── STYLE_BIBLE.md                # Upgraded VinCreation v3 style bible
-│   ├── VINCREATION_V3_STANDARD.md    # Sculpted 3D, slapstick, camera, subtitle & overlay craft rules
-│   ├── TROUBLESHOOTING.md            # Battle-tested fixes (delayRender, UV tiling, FFmpeg/Windows, readability traps)
-│   └── reports/                      # Measured numeric reference reports (lighting, ink, depth, motion, etc.)
-└── templates/
-    ├── scene/                        # Complete proven Ghost Army v3 Remotion + Three.js starter kit
-    ├── audio/                        # Pure-NumPy procedural SFX + score + voice-ducked LUFS master template
-    └── scripts/                      # Portable CLI tools (render-short.mjs, render-stills.mjs, build_subtitles.py, qa_video.py, sbs_sheet.py)
+├── SKILL.md                                     # Style 1: VinCreation Cartoon 3D v3 main skill contract
+├── README.md                                    # This multi-style suite overview & installation guide
+├── LICENSE                                      # MIT License
+├── references/                                  # Cartoon 3D v3 style bible, standards, troubleshooting & measured reports
+├── templates/
+│   ├── scene/                                   # Cartoon 3D v3 Remotion + Three.js starter kit
+│   ├── audio/                                   # Pure-NumPy procedural SFX + score + voice-ducked LUFS master template
+│   └── scripts/                                 # Portable CLI tools (render-short.mjs, render-stills.mjs, build_subtitles.py, qa_video.py, sbs_sheet.py)
+└── skills/
+    └── vincreation-roblox-anime/                # Style 2: VinCreation Roblox Anime-Cinematic v3 (self-contained skill!)
+        ├── SKILL.md                             # Main Roblox Anime-Cinematic v3 contract & pipeline
+        ├── README.md                            # Style-specific quickstart
+        ├── references/                          # Style Bible, R6 Rig & Weapons, Spline Cinematography, 10 Zero-Noise VFX
+        └── templates/
+            ├── scene/                           # 10 Cinema v3 Three.js + GLSL + Remotion modules (incl. weapons.ts & lensblur.ts)
+            └── scripts/                         # Portable CLI render, still-check, subtitle & QA scripts
 ```
 
 ---
 
 ## How to Install in Any AI Agent
 
-Clone this public repo (or copy the `vincreation-skill/` folder intact) into your target agent's skills directory:
+Clone this public repo into your agent's skills directory:
 
 - **Antigravity (Global — all projects):**
   ```bash
   git clone https://github.com/Vincent030306/vincreation-skill.git ~/.agents/skills/vincreation-skill
   ```
   *(Windows PowerShell: `git clone https://github.com/Vincent030306/vincreation-skill.git "$HOME\.agents\skills\vincreation-skill"`)*
-- **Antigravity (Workspace-specific):**
-  `<your-project>/.agents/skills/vincreation-skill/`
+  - To also expose **Roblox Anime-Cinematic** as a top-level skill alongside Cartoon 3D, copy `skills/vincreation-roblox-anime` into `~/.agents/skills/vincreation-roblox-anime`.
 - **Claude Code:**
   ```bash
   git clone https://github.com/Vincent030306/vincreation-skill.git ~/.claude/skills/vincreation-skill
   ```
 - **Codex / Cursor / Other Agent Frameworks:**
-  Clone into `<your-project>/.agents/skills/vincreation-skill/` or paste the repo URL directly to your AI agent and ask it to install the skill.
+  Clone into `<your-project>/.agents/skills/vincreation-skill/` or paste the repo URL directly to your AI agent and ask it to install both styles.
 
 ### Prerequisites in Target Remotion Project
 - Node.js 18+ with Remotion (`remotion`, `@remotion/bundler`, `@remotion/renderer`, `@remotion/three`, `@react-three/fiber`, `three`, `postprocessing`)
@@ -57,17 +61,18 @@ Clone this public repo (or copy the `vincreation-skill/` folder intact) into you
 
 ---
 
-## Example Prompts to Trigger VinCreation Skill
+## Example Prompts
 
-**Indonesian:**
+**Style 1 — Cartoon 3D (Indonesian / English):**
 > *"Gunakan VinCreation Skill untuk membuat video kartun 3D vertikal tentang [topik] pakai VO ini. Pastikan kualitas penuh standar VinCreation v3 (model 3D sculpted, akting slapstick + cutaway komedi cepat, kamera dinamis, subtitle kinetik pita aman bawah, dan QA penuh)."*
 
-**English:**
-> *"Use VinCreation Skill to create a vertical 9:16 cartoon 3D story short about [topic] with full VinCreation v3 quality (sculpted 3D world, slapstick acting & cutaways, dynamic camera, lower-safe-band kinetic subtitles, comic overlays, and full QA)."*
+**Style 2 — Roblox Anime-Cinematic (Indonesian / English):**
+> *"Pakai skill `vincreation-roblox-anime` untuk buat video cerita anime Roblox vertikal 9:16 tentang [topik/cerita] dengan karakter R6 otentik, senjata 3D detail, fight scene dinamis, kamera 9:16 anti-terpotong, VFX zero-noise, dan QA penuh."*
 
 ---
 
 ## Credits & License
 
-- Built on top of the open-source MIT foundation from [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) (`cartoon-3d-short`) and expanded with all **VinCreation v3** production upgrades (sculpted 3D geometry, slapstick acting & 30+ cutaway comedy beats, kinetic ID/EN subtitles, comic overlays, 3D particle pools, anti-deadlock rendering, and portable BS.1770-4 QA).
+- Cartoon 3D style builds on top of the open-source MIT foundation from [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) (`cartoon-3d-short`) expanded with all **VinCreation v3** production upgrades.
+- Roblox Anime-Cinematic style (`skills/vincreation-roblox-anime`) is engineered cleanly from scratch in Three.js + Custom GLSL + Remotion with canonical Roblox R6 rigs, high-craft 3D weapons, 10 zero-noise VFX modules, and start-to-end 9:16 frustum verification.
 - Released under the [MIT License](./LICENSE).

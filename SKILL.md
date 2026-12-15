@@ -23,6 +23,8 @@ Self-contained production workflow and starter kit for **high-energy vertical 9:
 Proven benchmark: **Ghost Army v3** (104 s, 3,120 frames, Indonesian `[angry]` VO, 30+ slapstick comedy beats & cutaways, mean motion diff `7.48`, `0` black/white/frozen/pop/held frames, `-13.35 LUFS`).
 
 > **Why this skill exists:** Baseline 2D-in-3D shorts easily look flat, boxy, and boring (*"b aja"*) when built with raw boxes, stiff standing characters, slow static cameras, and no visual comedy or subtitles. Every project built with **VinCreation Skill** MUST meet the **VinCreation v3 Quality Standard** on the very first render.
+>
+> **Other VinCreation Art Styles in this repo:** For dark-fantasy / Solo-Leveling **Roblox Anime-Cinematic** shorts (canonical zero-neck Roblox R6 rigs, sculpted 3D weapons, 10 zero-noise GLSL/3D VFX, 85mm bokeh), load [`./skills/vincreation-roblox-anime/SKILL.md`](./skills/vincreation-roblox-anime/SKILL.md).
 
 ---
 
