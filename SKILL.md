@@ -24,7 +24,7 @@ Proven benchmark: **Ghost Army v3** (104 s, 3,120 frames, Indonesian `[angry]` V
 
 > **Why this skill exists:** Baseline 2D-in-3D shorts easily look flat, boxy, and boring (*"b aja"*) when built with raw boxes, stiff standing characters, slow static cameras, and no visual comedy or subtitles. Every project built with **VinCreation Skill** MUST meet the **VinCreation v3 Quality Standard** on the very first render.
 >
-> **Other VinCreation Art Styles in this repo:** For dark-fantasy / Solo-Leveling **Roblox Anime-Cinematic** shorts (canonical zero-neck Roblox R6 rigs, sculpted 3D weapons, 10 zero-noise GLSL/3D VFX, 85mm bokeh), load [`./skills/vincreation-roblox-anime/SKILL.md`](./skills/vincreation-roblox-anime/SKILL.md).
+> **Other VinCreation Art Styles in this repo:** For dark-fantasy / Solo-Leveling **Roblox Anime-Cinematic** shorts (canonical zero-neck Roblox R6 rigs, sculpted 3D weapons, 10 zero-noise GLSL/3D VFX, 85mm bokeh), load [`./skills/vincreation-roblox-anime/SKILL.md`](./skills/vincreation-roblox-anime/SKILL.md). For "In This Town" / "Di Kota Ini" **Roblox Town Story** shorts with genuine R6 meshes in Blender, load [`./skills/vincreation-roblox-town-story/SKILL.md`](./skills/vincreation-roblox-town-story/SKILL.md).
 
 ---
 

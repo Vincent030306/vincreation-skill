@@ -1,0 +1,8 @@
+[
+  {"name": "bimo", "skin": "#e8b088", "top": "#f26a21", "sleeve": "#f26a21", "bottom": "#2c4a86", "shoe": "#c92f2f", "accent": "#ffd23a", "kind": "hoodie", "under": "#f5f5f5", "hair": "messy", "hairColor": "#4a2817", "brow": "#3a1e10"},
+  {"name": "nenek", "skin": "#e9bd9c", "top": "#8a5cc9", "sleeve": "#8a5cc9", "bottom": "#54357f", "shoe": "#6b2233", "accent": "#ffd98a", "kind": "cardigan", "hair": "bun", "hairColor": "#e6e2ea", "brow": "#b9b2c2", "glasses": true, "blush": true, "jeans": false},
+  {"name": "raka", "skin": "#a86c42", "top": "#1fa08c", "sleeve": "#1fa08c", "bottom": "#30384c", "shoe": "#f0f0f0", "accent": "#ffffff", "kind": "stripe", "hair": "swoop", "hairColor": "#1d1614", "brow": "#1d1614"},
+  {"name": "dina", "skin": "#8c5637", "top": "#ffc928", "sleeve": "#ffc928", "bottom": "#d4437c", "shoe": "#ffffff", "accent": "#e8335f", "kind": "tee", "emblem": "heart", "hair": "long", "hairColor": "#231713", "brow": "#231713", "blush": true},
+  {"name": "pakrt", "skin": "#c98d5e", "top": "#f2f2ee", "sleeve": "#f2f2ee", "bottom": "#38302c", "shoe": "#241c18", "accent": "#c02a2a", "tie": "#c02a2a", "kind": "shirt", "hair": "cap", "hairColor": "#23407e", "brow": "#2a211d", "mustache": true, "jeans": false},
+  {"name": "joko", "skin": "#f0c19a", "top": "#d8343a", "sleeve": "#f1f1f1", "bottom": "#27313f", "shoe": "#1f6fd0", "accent": "#ffffff", "kind": "tee", "emblem": "star", "hair": "beanie", "hairColor": "#2a6fd6", "brow": "#5b3a22"}
+]

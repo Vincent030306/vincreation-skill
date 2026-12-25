@@ -1,0 +1,21 @@
+{
+  "title": "Kota Bintang Jatuh",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+30%",
+  "pitch": "+12Hz",
+  "fps": 30,
+  "world": {
+    "rule": "Tiap malam bintang jatuh, dan bintang itu satu-satunya sumber listrik kota.",
+    "color": "emas = bintang, biru malam = dunia tanpa bintang",
+    "secret": "Bintangnya hidup."
+  },
+  "shots": [
+    {"id": "s01", "beat": "hook", "vo": "Di kota ini, bintang jatuh setiap malam.", "size": "EWS", "move": "pullOut", "mood": "night", "action": "Bintang-bintang emas jatuh ke jalan kota", "vfx": ["Trail"], "sfx": ["whoosh"], "hot": ["bintang"]},
+    {"id": "s02", "beat": "rule", "vo": "Satu bintang cukup buat listrik satu rumah.", "size": "WS", "move": "pushIn", "mood": "night", "action": "Warga memegang bintang, jendela rumah menyala", "vfx": ["GodRays"], "sfx": ["sparkle"], "hot": ["listrik"]},
+    {"id": "s03", "beat": "proof", "vo": "Jadi tiap malam, semua orang berebut.", "size": "MS", "move": "dolly", "mood": "night", "action": "Warga lari ke arah kamera dengan tangan di atas", "vfx": ["Puffs"], "sfx": ["step"], "hot": ["berebut"]},
+    {"id": "s04", "beat": "hero", "vo": "Kecuali aku. Aku belum pernah dapat satu pun.", "size": "CU", "move": "pushIn", "mood": "night", "action": "Tokoh utama menunduk, rumahnya gelap", "vfx": [], "sfx": [], "hot": ["aku"]},
+    {"id": "s05", "beat": "escalation", "vo": "Sampai malam ini, satu bintang", "size": "WS", "move": "follow", "mood": "night", "action": "Satu bintang besar jatuh lurus ke arah tokoh", "vfx": ["Trail"], "sfx": ["riser"], "hot": []},
+    {"id": "s06", "beat": "turn", "vo": "jatuh tepat di depanku.", "size": "MS", "move": "orbit", "mood": "night", "action": "Benturan: percikan, gelombang, tanah pecah", "vfx": ["Sparks", "Shockwave"], "sfx": ["impact", "crackle"], "hot": ["jatuh"]},
+    {"id": "s07", "beat": "payoff", "vo": "Dan bintang itu, membuka matanya.", "size": "CU", "move": "pushIn", "mood": "night", "action": "Bintang membuka mata, wajah tokoh diterangi emas", "vfx": ["GodRays"], "sfx": ["pop", "sparkle"], "hot": ["matanya"]}
+  ]
+}
