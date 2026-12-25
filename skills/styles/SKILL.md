@@ -33,4 +33,6 @@ Keluarannya satu baris per gaya: nama, lokasi `SKILL.md`, ringkasan. Daftar ini 
 
 Baca `SKILL.md` gaya terpilih sampai habis, lalu ikuti alurnya. Semua path relatif di dalamnya dihitung dari folder `SKILL.md` tersebut, bukan dari folder skill ini. Ide yang ditulis pengguna setelah nama gaya adalah bahan untuk gaya itu. Kalau belum ada ide, tanyakan topiknya atau tawarkan ide sesuai skill tersebut.
 
+Kalau pengguna belum punya hook atau naskahnya terasa datar, baca dulu `../vincreation-hook/SKILL.md` untuk mencari atau membuat hook, lalu lanjut ke gaya pilihan.
+
 Pakai satu gaya per video. Aturan antar gaya saling bertentangan, misalnya mesin render dan posisi subtitle, jadi jangan dicampur kecuali diminta.

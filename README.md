@@ -11,8 +11,11 @@
 | **1. Cartoon 3D Slapstick (v3)** | [`./SKILL.md`](./SKILL.md) *(repo root)* | 2D expressive slapstick bean-head characters in a sculpted colourful 3D inked world (world `InkPass`, DOF, comic overlays, 30+ comedy cutaways) | History, science, viral story explainers, comedy |
 | **2. Roblox Anime-Cinematic (v3)** | [`./skills/vincreation-roblox-anime/SKILL.md`](./skills/vincreation-roblox-anime/SKILL.md) | Authentic zero-neck Roblox R6 characters, matte layered 3D anime hair, bold thick-outlined 2D faces, HDR lava/rune armor textures, sculpted 3D weapons (`Demon-King Longsword`, `Volcanic Greatsword`, `8 Spirit Blades`), 10 zero-noise GLSL/3D VFX (`Arch Portal`, `Erupting Crystal Wave`, `Rising Roblox Cubes`, `Severable Solo-Leveling HUDs`), 85mm `LensBlur` bokeh & 2-frame B&W impact flashes | Dark fantasy, Solo-Leveling / RPG leveling drama, anime action shorts |
 | **3. Roblox Town Story** | [`./skills/vincreation-roblox-town-story/SKILL.md`](./skills/vincreation-roblox-town-story/SKILL.md) | Genuine Roblox R6 meshes (read from your own Roblox Studio install) with bendable limbs, IK and spring follow-through, cinematic night town, wet reflections, volumetric haze, layered sparks / smoke / shockwaves, rendered in **Blender EEVEE** | "In This Town" / "Di Kota Ini" stories, absurd-rule worlds, emotional or comedic Roblox stories |
+| **4. PS1 / VHS Horror** | [`./skills/vincreation-ps1-vhs-horror/SKILL.md`](./skills/vincreation-ps1-vhs-horror/SKILL.md) | 1998 PlayStation / camcorder look: pixel-grid snap, Bayer dithering, VHS tracking noise, NearestFilter grime, low-poly entity rig, handheld zoom HUD, synthesized tape audio | Analog horror, found footage, urban legends |
 
 **Quick pick:** type `/styles` to list every installed style, or `/styles <style> <idea>` to start right away. See [`./skills/styles/SKILL.md`](./skills/styles/SKILL.md).
+
+**Need a hook first?** [`./skills/vincreation-hook/SKILL.md`](./skills/vincreation-hook/SKILL.md) finds viral hooks and writes original ones for any style, including the "30 TON?!" number-shock beat.
 
 ---
 
@@ -30,6 +33,8 @@ vincreation-skill/
 │   └── scripts/                                 # Portable CLI tools (render-short.mjs, render-stills.mjs, build_subtitles.py, qa_video.py, sbs_sheet.py)
 └── skills/
     ├── styles/                                  # `/styles` picker: lists installed styles and loads the chosen one
+    ├── vincreation-hook/                        # Hook research and writing for every style (not an art style)
+    ├── vincreation-ps1-vhs-horror/              # Style 4: PS1 / VHS analog horror (self-contained)
     ├── vincreation-roblox-town-story/           # Style 3: Roblox Town Story (Blender + genuine R6 meshes, self-contained)
     └── vincreation-roblox-anime/                # Style 2: VinCreation Roblox Anime-Cinematic v3 (self-contained skill!)
         ├── SKILL.md                             # Main Roblox Anime-Cinematic v3 contract & pipeline

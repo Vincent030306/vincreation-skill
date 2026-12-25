@@ -14,10 +14,11 @@ akar = [sini.parent.parent.parent] + [b / d / "skills" for b in (kerja, rumah) f
 calon = [sini.parent.parent / "SKILL.md", *sorted(sini.parent.glob("*/SKILL.md"))] if (sini.parent.parent / "templates").exists() else []
 for a in akar:   # repo dulu, baru salinan lepas di sebelahnya
     calon += [a / "vincreation-skill" / "SKILL.md", *sorted((a / "vincreation-skill" / "skills").glob("*/SKILL.md")), *sorted(a.glob("vincreation-*/SKILL.md"))]
+BUKAN_GAYA = {"styles", "vincreation-hook"}
 sudah = set(); sys.stdout.reconfigure(encoding="utf-8")
 for p in calon:
     if not p.is_file(): continue
     nama, ringkas = baca(p)
-    if nama == "styles" or nama in sudah: continue
+    if nama in BUKAN_GAYA or nama in sudah: continue
     sudah.add(nama); print(f"{nama} | {p.resolve()} | {ringkas}")
 if not sudah: sys.exit("Belum ada gaya terpasang. Clone https://github.com/Vincent030306/vincreation-skill ke folder skills.")
